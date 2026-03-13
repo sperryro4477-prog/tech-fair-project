@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.env
+
+# Data files generated during training
+data/processed/*.npy
+data/feedback.jsonl
+
+# Trained model artifacts
+models/career_classifier.keras
+models/career-model/*.bin
+models/career-model/model.json
+
+# OS
+.DS_Store
+Thumbs.db
